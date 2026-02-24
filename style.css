@@ -1,0 +1,103 @@
+body {
+    background-color: #19002e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:antiquewhite;
+}
+
+.container {
+    background-color: #2f0b4b;
+    display: flex;
+    align-items: center;
+    justify-content: row;
+    flex-direction: column;
+    width: 90%;
+    /* margin: auto; */
+    text-align: center;
+    gap: 20px;
+}
+.synthName {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.oscillators {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.vco1 {
+    background-color: #900048;
+    min-width: 250px;
+    min-height: 250px;
+    padding: 20px;
+
+}
+
+.vco2 {
+    background-color: #900048;
+    min-width: 250px;
+    min-height: 250px;
+    padding: 20px;
+}
+
+.vcoMix {
+    background-color: #900048;
+    min-width: 250px;
+    min-height: 250px;
+}
+
+.lfo1 {
+    background-color: #900048;
+    min-width: 250px;
+    min-height: 250px;
+}
+
+.lfo2 {
+    background-color: #900048;
+    min-width: 250px;
+    min-height: 250px;
+}
+
+.modeVco {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.vco1 h3, .vco1 p, .vco1 h5, .vco2 h3, .vco2 p, .vco2 h5{
+    margin: 0;
+}
+
+.vco1 h3, .vco2 h3{
+    margin-bottom: 20px;
+}
+
+.vco1 p, .vco2 p {
+    margin-bottom: 20px;
+}
+
+.ledBox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.led {
+    width: 15px;
+    height: 10px;
+    background-color: red;
+}
+
+#modeVco1Button {
+    display: flex;
+    align-self: flex-start;
+}
+
+#vco1Led1, #vco2Led1 {
+    background-color: green;
+}

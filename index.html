@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Synth</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class = 'container'>
+            <h1 class="synthName">SYNTH</h1>
+            <div class="oscillators">
+
+                <div class = 'vco1'>
+                    <div style="display: flex; align-items: flex-start; justify-content: flex-start;">
+                        <h3>VCO 1</h3>
+                    </div>
+                    <div style="display:flex; align-items: flex-start; justify-content: center;">
+                        <p>WAVEFORM</p>
+                    </div>
+                    <div class="modeVco">
+                        <div class ="modes">
+                            <div class="ledBox">
+                                <div class="led" id="vco1Led1"></div>
+                                <h5 class="mode" id="sine">SINE</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco1Led2"></div>
+                                <h5 class="mode" id="sawtooth">SAWTOOTH</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco1Led3"></div>
+                                <h5 class="mode" id="triangle">TRIANGLE</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco1Led4"></div>
+                                <h5 class="mode" id="square">SQUARE</h5>
+                            </div>
+                        </div>
+                        <button id="modeVco1Button">MODE</button>
+                    </div>
+                </div>
+
+                <div class = 'vco2'>
+                    <div style="display: flex; align-items: flex-start; justify-content: flex-start;">
+                        <h3>VCO 2</h3>
+                    </div>
+                    <div style="display:flex; align-items: flex-start; justify-content: center;">
+                        <p>WAVEFORM</p>
+                    </div>
+                    <div class="modeVco">
+                        <div class ="modes">
+                            <div class="ledBox">
+                                <div class="led" id="vco2Led1"></div>
+                                <h5 class="mode" id="sine">SINE</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco2Led2"></div>
+                                <h5 class="mode" id="sawtooth">SAWTOOTH</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco2Led3"></div>
+                                <h5 class="mode" id="triangle">TRIANGLE</h5>
+                            </div>
+
+                            <div class="ledBox">
+                                <div class="led" id="vco2Led4"></div>
+                                <h5 class="mode" id="square">SQUARE</h5>
+                            </div>
+                        </div>
+                        <button id="modeVco2Button">MODE</button>
+                    </div>
+                </div>
+
+                <div class = 'vcoMix'>
+                    <h3>VCO MIX</h3>
+                </div>
+
+                <div class = 'lfo1'>
+                    <h3>LFO 1</h3>
+                </div>
+
+                <div class = 'lfo2'>
+                    <h3>LFO 2</h3>
+                </div>
+                <div class="btn">
+                    <button id="start">START</button>
+                </div>
+                <div class="btn">
+                    <button id="stop">STOP</button>
+                </div>
+            </div>
+        </div>
+    </body>
+
+    <script src = 'app.js'></script>
+</html>
